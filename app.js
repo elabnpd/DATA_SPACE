@@ -10,7 +10,7 @@
 // ============================================================
 
 const GITHUB_OWNER = "elabnpd";
-const GITHUB_REPO = "DB_SPACE";
+const GITHUB_REPO = "DATA_SPACE";
 const GITHUB_BRANCH = "main";
 const GITHUB_FOLDER = "files";
 
