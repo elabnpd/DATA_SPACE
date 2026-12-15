@@ -33,7 +33,7 @@ const WORKER_URL =
 
 // GitHub App callback URL
 const REDIRECT_URI =
-    "https://elabnpd.github.io/DB_SPACE/";
+    "https://elabnpd.github.io/DATA_SPACE/";
 
 
 // GitHub API
